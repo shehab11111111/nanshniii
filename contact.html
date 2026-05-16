@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصنع الثلج | تواصل معنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="contact" data-page-title="تواصل معنا">
+  <canvas id="iceCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><i class="bi bi-snow2"></i></span>
+      <span>
+        <strong data-bind="businessNameEn">ICE PLUS</strong>
+        <small data-bind="businessNameAr">مصنع الثلج</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main class="container section-spacing">
+    <section class="contact-layout">
+      <div class="glass-panel contact-card">
+        <span class="section-kicker">اتصل بنا</span>
+        <h1>نستقبل طلبات الأفراد والجملة</h1>
+        <p>هذه النسخة مربوطة على واتساب مباشرة. عبّي النموذج، واضغط إرسال، وتوصلك رسالة جاهزة على الواتساب.</p>
+
+        <div class="contact-points">
+          <div><i class="bi bi-telephone"></i><span data-bind="contactDisplay">+218 91 234 5678</span></div>
+          <div><i class="bi bi-geo-alt"></i><span data-bind="location">طرابلس - ليبيا</span></div>
+          <div><i class="bi bi-clock"></i><span data-bind="workingHours">يوميًا</span></div>
+        </div>
+      </div>
+
+      <form class="glass-panel contact-form" onsubmit="return false;">
+        <label>
+          <span>الاسم</span>
+          <input id="contactName" type="text" placeholder="اسمك" />
+        </label>
+        <label>
+          <span>الهاتف</span>
+          <input id="contactPhone" type="tel" placeholder="رقم الهاتف" />
+        </label>
+        <label>
+          <span>نوع الطلب</span>
+          <select id="contactType">
+            <option>طلب أفراد</option>
+            <option>طلب كافيه</option>
+            <option>طلب جملة</option>
+          </select>
+        </label>
+        <label>
+          <span>التفاصيل</span>
+          <textarea id="contactDetails" rows="5" placeholder="اكتب التفاصيل اللي تبيها"></textarea>
+        </label>
+        <button id="contactSendBtn" type="button" class="btn-primary wide">إرسال على واتساب</button>
+      </form>
+    </section>
+  </main>
+
+  <a href="#" class="floating-whatsapp" data-whatsapp-link data-message="السلام عليكم، نبي نتواصل معاكم">
+    <i class="bi bi-whatsapp"></i>
+    <span>واتساب</span>
+  </a>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

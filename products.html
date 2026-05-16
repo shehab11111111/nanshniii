@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصنع الثلج | المنتجات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="products" data-page-title="المنتجات">
+  <canvas id="iceCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><i class="bi bi-snow2"></i></span>
+      <span>
+        <strong data-bind="businessNameEn">ICE PLUS</strong>
+        <small data-bind="businessNameAr">مصنع الثلج</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html" class="active">المنتجات</a>
+      <a href="contact.html">تواصل معنا</a>
+      <button class="cart-pill" id="openCartBtn"><i class="bi bi-bag"></i> السلة <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-mini glass-panel">
+      <div>
+        <span class="section-kicker">المنتجات</span>
+        <h1>منتجات <span data-bind="businessNameAr">مصنع الثلج</span></h1>
+        <p>بحث، تصنيف، بطاقات عرض، وصف وسعر، وسلة ترسل الطلب مباشرة على واتساب.</p>
+      </div>
+    </section>
+
+    <section class="filters-bar glass-panel">
+      <div class="search-box">
+        <i class="bi bi-search"></i>
+        <input id="searchInput" type="text" placeholder="ابحث عن المنتج" />
+      </div>
+      <div class="select-box">
+        <i class="bi bi-tags"></i>
+        <select id="categoryFilter"></select>
+      </div>
+    </section>
+
+    <section class="products-grid" id="productsGrid"></section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-mask" id="cartMask"></div>
+    <div class="cart-panel glass-panel" id="cart">
+      <div class="cart-head">
+        <h2>السلة</h2>
+        <button class="icon-close" id="closeCartBtn"><i class="bi bi-x-lg"></i></button>
+      </div>
+
+      <div id="cartItems" class="cart-items">
+        <p class="cart-empty">سلتك فارغة.</p>
+      </div>
+
+      <div class="cart-summary">
+        <div><span>الإجمالي</span><strong id="subtotalText">0.00 د.ل</strong></div>
+        <div><span>الشحن</span><strong id="shippingText">0.00 د.ل</strong></div>
+        <div class="grand"><span>الإجمالي الكلي</span><strong id="grandTotalText">0.00 د.ل</strong></div>
+      </div>
+
+      <form class="checkout-form" onsubmit="return false;">
+        <div class="form-grid">
+          <label>
+            <span>الاسم</span>
+            <input id="orderFirstName" type="text" placeholder="الاسم الأول" />
+          </label>
+          <label>
+            <span>اللقب</span>
+            <input id="orderLastName" type="text" placeholder="اسم العائلة" />
+          </label>
+          <label>
+            <span>الهاتف</span>
+            <div class="phone-wrap">
+              <bdi>+218</bdi>
+              <input id="orderPhone" type="tel" placeholder="912345678" />
+            </div>
+          </label>
+          <label>
+            <span>المدينة</span>
+            <select id="citySelect" data-role="city-select"></select>
+          </label>
+        </div>
+        <p class="helper-note">الطلب يترسل مباشرة على واتساب بعد الضغط.</p>
+        <button id="sendOrderBtn" type="button" class="btn-primary wide">إرسال الطلب على واتساب</button>
+      </form>
+    </div>
+  </aside>
+
+  <a href="#" class="floating-whatsapp" data-whatsapp-link data-message="السلام عليكم، نبي نستفسر عن المنتجات">
+    <i class="bi bi-whatsapp"></i>
+    <span>واتساب</span>
+  </a>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

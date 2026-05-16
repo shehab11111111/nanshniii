@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصنع الثلج | تفاصيل المنتج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="product-detail" data-page-title="تفاصيل المنتج">
+  <canvas id="iceCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><i class="bi bi-snow2"></i></span>
+      <span>
+        <strong data-bind="businessNameEn">ICE PLUS</strong>
+        <small data-bind="businessNameAr">مصنع الثلج</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html" class="active">المنتجات</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="products.html">رجوع للمتجر</a>
+    </nav>
+  </header>
+
+  <main class="container section-spacing">
+    <section class="detail-layout">
+      <div class="glass-panel detail-visual">
+        <div id="detailThumb" class="product-thumb blue large-thumb"><i class="bi bi-snow"></i></div>
+      </div>
+      <div class="glass-panel detail-copy">
+        <span id="detailStatus" class="status available static-status">متوفر</span>
+        <h1 id="detailName">اسم المنتج</h1>
+        <p id="detailDesc">وصف المنتج يظهر هنا.</p>
+        <div class="detail-price-row">
+          <strong id="detailPrice">0.00 د.ل</strong>
+          <button id="detailAddBtn" class="btn-primary" type="button">أضف للسلة</button>
+        </div>
+        <div class="detail-features">
+          <div><i class="bi bi-check2-circle"></i><span>تجهيز صحي ونظيف</span></div>
+          <div><i class="bi bi-check2-circle"></i><span>مناسب للمنازل والكافيهات</span></div>
+          <div><i class="bi bi-check2-circle"></i><span>طلب مباشر على واتساب</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#" class="floating-whatsapp" data-whatsapp-link data-message="السلام عليكم، نبي استفسر عن أحد المنتجات">
+    <i class="bi bi-whatsapp"></i>
+    <span>واتساب</span>
+  </a>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
